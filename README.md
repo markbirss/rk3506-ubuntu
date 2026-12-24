@@ -19,7 +19,7 @@ Board Name | SD/EMMC |  Repo |
 | eByte ECB41-PGE1N2-N | SDCard | https://github.com/markbirss/rk3506-ubuntu/tree/e-byte |
 | Qiyang RK3506B ( 256MB STAMP ) Dev Kit | SDCard | https://github.com/markbirss/rk3506-ubuntu/tree/qiyang |
 | Luckfox Lyra with ST7305 300x400 RCLD Display | SDCard | https://github.com/markbirss/rk3506-ubuntu/tree/st7305 |
-| Luckfox Lyra Zero W 4.2-inch reflective touchscreen display Osptek YDP420HT004-V3 | SDcard | https://github.com/markbirss/rk3506-ubuntu.git/tree/st7305-touch |
+| Luckfox Lyra Zero W 4.2-inch reflective touchscreen display Osptek YDP420HT004-V3 | SDcard | https://github.com/markbirss/rk3506-ubuntu/tree/st7305-touch |
 
 WIP Boards
 Board Name | USB |  Repo |
