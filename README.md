@@ -43,6 +43,25 @@ SDI		Blue			GPIO3			8
 RESET		White			GPIO10			9			
 ```
 
+```
+evtest is already the newest version (1:1.35-1).
+The following packages were automatically installed and are no longer required:
+  libgl1-amber-dri libglapi-amber libllvm19 libwayland-server0 libxcb-dri2-0
+Use 'apt autoremove' to remove them.
+
+
+apt -y update; apt -y install i2c-tools evtest
+
+
+# evtest
+No device specified, trying to scan all of /dev/input/event*
+Available devices:
+/dev/input/event0:      bt-powerkey
+/dev/input/event1:      0-0038 generic ft5x06 (01)
+Select the device event number [0-1]: 
+
+```
+
 ./kernel-6.1/arch/arm/boot/dts/rk3506b-luckfox-lyra-zero-w-sd.dts
 
 ```
@@ -298,6 +317,12 @@ mv ubuntu_24.04.4.tar.gz ubuntu/ubuntu_24.04.3.tar.gz
 #./build.sh lunch
 # sudo ./build.sh
 # sudo ./rkflash.sh update
+
+```
+
+U8G2 Touch Test with RP2040
+
+https://github.com/markbirss/U8g2_test/tree/touch
 
 ```
 
