@@ -1,6 +1,10 @@
 # rk3506-ubuntu 
 
-# Ubuntu 24.04.4 with 4.2 inch 300x400 ST7305 RLCD Display with touch
+# Ubuntu 24.04.4 with 4.2-inch reflective touchscreen display The Osptek YDP420HT004-V3
+
+https://www.aliexpress.com/item/1005012677585792.html
+
+https://wiki.luckfox.com/assets/images/Luckfox-Lyra-Zero-W-inter-89137eb10d92d9ce409d5328aafd2eb0.webp
 
 ```
 Red	3V3		3V3			VSYS
