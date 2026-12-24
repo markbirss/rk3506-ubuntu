@@ -6,6 +6,9 @@ https://www.aliexpress.com/item/1005012677585792.html
 
 https://wiki.luckfox.com/assets/images/Luckfox-Lyra-Zero-W-inter-89137eb10d92d9ce409d5328aafd2eb0.webp
 
+<img width="790" height="1200" alt="image" src="https://github.com/user-attachments/assets/f8ee8cd9-c1d7-4adf-a40f-24b3b0941994" />
+
+
 ```
 Red	3V3		3V3			VSYS
 Yellow	I2C-SDA		RMIO0	A0		VSYS
