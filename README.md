@@ -1,6 +1,49 @@
 # rk3506-ubuntu 
 
-# Ubuntu 24.04.4 with 4.2 inch 300x400 ST7305 RLCD Display
+# Ubuntu 24.04.4 with 4.2 inch 300x400 ST7305 RLCD Display with touch
+
+```
+Red	3V3		3V3			VSYS
+Yellow	I2C-SDA		RMIO0	A0		VSYS
+Orange	I2C-SCL		RMIO1	A1		GND
+			RMIO2	A2	C6	RMIO22	UART_TX
+			GND		C7	RMIO23	UART_RX
+			RMIO3	A3	B6	RMIO14
+Purple	TP_INT		RMIO4	A4		GND
+White	TP_RST		RMIO5	A5	B5	RMIO13
+			3V3		B4	RMIO12
+			RMIO6	A6		GND
+			RMIO7	A7	B3	RMIO11
+			RMIO8	B0	B2	RMIO10
+			GND		B1	RMIO9
+			RMIO24	B1	D3	RMIO31		DISP-CS		Orange
+			RMIO25	B2		GND		GND		Black
+			RMIO26	B3	D2	RMIO30		DISP-MOSI	Blue
+			RMIO27	C2		GND		GND		Black
+			RMIO16	C0	D1	RMIO29		DISP-SCK	Yellow
+			RMIO28	C3	C1	RMIO17		DISP-DC(RS)	Gray		
+			GND		C2	RMIO18		DISP-RESET	White
+
+21 fpc to DIP 2.54
+Adapter
+
+GND		Black			GND
+TP_INT		Purple			GPIO12			1
+TP_SCL		Orange			GPIO9			2
+TP_SDA		Yellow			GPIO8			3
+TP_RST		White			GPIO11			4
+GND		Black			GND
+RS		Gray			GPIO6			5	used as DC
+3V3		Red			3V3
+TE		Brown			GPIO7				Not needed
+DC			Not used
+CS		Orange			GPIO5			6
+SCK		Yellow			GPIO2			7
+SDI		Blue			GPIO3			8
+RESET		White			GPIO10			9			
+```
+
+
 
 <img width="1121" height="793" alt="image" src="https://github.com/user-attachments/assets/ee3260f4-e215-40d6-ada3-9e21fabba77a" />
 
