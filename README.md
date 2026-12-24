@@ -324,7 +324,6 @@ U8G2 Touch Test with RP2040
 
 https://github.com/markbirss/U8g2_test/tree/touch
 
-```
 
 #IMPORTANT NOTE
 This SDK is provided for non commercial use only
